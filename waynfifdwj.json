@@ -1,0 +1,2255 @@
+﻿{
+  "wallpaper": "http://bobohome.ignorelist.com:20247/bing",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/CustomSpider.jar",
+  "lives": [
+    {
+      "name": "live",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/TV.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  ],
+  "sites": [
+    {
+      "key": "新云帧享",
+      "name": "新云帧享",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%96%B0%E4%BA%91%E5%B8%A7%E4%BA%AB.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "饭团影视",
+      "name": "饭团影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%A5%AD%E5%9B%A2%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "华谊影视",
+      "name": "华谊影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%8D%8E%E8%B0%8A%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "米饭",
+      "name": "米饭",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%B1%B3%E9%A5%AD.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "1234影视",
+      "name": "1234影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/1234%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "番茄短剧",
+      "name": "番茄短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%95%AA%E8%8C%84%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "小米",
+      "name": "小米影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%B0%8F%E7%B1%B3.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "永乐电影网",
+      "name": "永乐电影网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%B0%B8%E4%B9%90%E7%94%B5%E5%BD%B1%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "蚂蚁影视",
+      "name": "蚂蚁影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%9A%82%E8%9A%81%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "青橙影视",
+      "name": "青橙影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9D%92%E6%A9%99%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "青鸟影视",
+      "name": "青鸟影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9D%92%E9%B8%9F%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "青蛙影视",
+      "name": "青蛙影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9D%92%E8%9B%99%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "热播之家",
+      "name": "热播之家",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%83%AD%E6%92%AD%E4%B9%8B%E5%AE%B6.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "山水影视",
+      "name": "山水影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%B1%B1%E6%B0%B4%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "绅士影视",
+      "name": "绅士影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%BB%85%E5%A3%AB%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "视觉影院",
+      "name": "视觉影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%A7%86%E8%A7%89%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "手机影院",
+      "name": "手机影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%89%8B%E6%9C%BA%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "松果影视",
+      "name": "松果影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%9D%BE%E6%9E%9C%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "天寒影视",
+      "name": "天寒影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A4%A9%E5%AF%92%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "兔岛影院",
+      "name": "兔岛影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%85%94%E5%B2%9B%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "骚火影视",
+      "name": "骚火影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%AA%9A%E7%81%AB%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "迷你影视",
+      "name": "迷你影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%BF%B7%E4%BD%A0%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "蘑菇影视",
+      "name": "蘑菇影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%98%91%E8%8F%87%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "耐看点播",
+      "name": "耐看点播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%80%90%E7%9C%8B%E7%82%B9%E6%92%AD.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "南瓜影院",
+      "name": "南瓜影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%8D%97%E7%93%9C%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "泥视频",
+      "name": "泥视频",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%B3%A5%E8%A7%86%E9%A2%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "七猫",
+      "name": "七猫",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E4%B8%83%E7%8C%AB.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "七星短剧",
+      "name": "七星短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E4%B8%83%E6%98%9F%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "奇点影视",
+      "name": "奇点影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A5%87%E7%82%B9%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "汽水音乐",
+      "name": "汽水音乐",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "多多影视",
+      "name": "多多影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A4%9A%E5%A4%9A%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "饭搭子影视",
+      "name": "饭搭子影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%A5%AD%E6%90%AD%E5%AD%90%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "飞快",
+      "name": "飞快",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%A3%9E%E5%BF%AB.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "瓜子",
+      "name": "瓜子",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%93%9C%E5%AD%90.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "鬼片之家",
+      "name": "鬼片之家",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "韩小圈",
+      "name": "韩小圈",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9F%A9%E5%B0%8F%E5%9C%88.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "好剧影视",
+      "name": "好剧影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A5%BD%E5%89%A7%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "好看短剧",
+      "name": "好看短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A5%BD%E7%9C%8B%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "好剧屋",
+      "name": "好剧屋",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A5%BD%E5%89%A7%E5%B1%8B.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "黑夜影院",
+      "name": "黑夜影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%BB%91%E5%A4%9C%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "飞牛影视",
+      "name": "飞牛影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%A3%9E%E7%89%9B%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "枫叶影院",
+      "name": "枫叶影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%9E%AB%E5%8F%B6%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "浮光影视",
+      "name": "浮光影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%B5%AE%E5%85%89%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "高清点播",
+      "name": "高清点播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%AB%98%E6%B8%85%E7%82%B9%E6%92%AD.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "短剧聚合",
+      "name": "短剧聚合",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%9F%AD%E5%89%A7%E8%81%9A%E5%90%88.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "采集聚合",
+      "name": "采集聚合",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%87%87%E9%9B%86%E8%81%9A%E5%90%88.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "达达兔",
+      "name": "达达兔",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%BE%BE%E8%BE%BE%E5%85%94.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "大马猴",
+      "name": "大马猴",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A4%A7%E9%A9%AC%E7%8C%B4.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "大师兄影视",
+      "name": "大师兄影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A4%A7%E5%B8%88%E5%85%84%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "嘀嗒影视",
+      "name": "嘀嗒影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%98%80%E5%97%92%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "第七影院",
+      "name": "第七影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%AC%AC%E4%B8%83%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "蝶卡影视",
+      "name": "蝶卡影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%9D%B6%E5%8D%A1%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "短剧",
+      "name": "短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "抖音",
+      "name": "抖音",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%8A%96%E9%9F%B3.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "洛雪TV",
+      "name": "洛雪TV",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9B%AA%E7%B3%95TV.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "集百沙雕",
+      "name": "集百沙雕",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9B%86%E7%99%BE%E6%B2%99%E9%9B%95.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "2400恐怖片",
+      "name": "2400恐怖片",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/2400%E6%81%90%E6%80%96%E7%89%87.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "3030相声小品",
+      "name": "3030相声小品",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/3030%E7%9B%B8%E5%A3%B0%E5%B0%8F%E5%93%81.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "DJ嗨曲网",
+      "name": "DJ嗨曲网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/DJ%E5%97%A8%E6%9B%B2%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "dj秀",
+      "name": "dj秀",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/dj%E7%A7%80.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "水晶DJ网",
+      "name": "水晶DJ网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%B0%B4%E6%99%B6DJ%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "喜马拉雅",
+      "name": "喜马拉雅",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "movie",
+      "name": "movie",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/movie.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "92523影视",
+      "name": "92523影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/92523%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "acfun",
+      "name": "acfun",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/acfun.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "LSYS",
+      "name": "LSYS",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/LSYS.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "VIP电影",
+      "name": "VIP电影",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/VIP%E7%94%B5%E5%BD%B1.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "TVB云播",
+      "name": "TVB云播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/TVB%E4%BA%91%E6%92%AD.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "VIP兔",
+      "name": "VIP兔",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/VIP%E5%85%94.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "百花影院",
+      "name": "百花影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%99%BE%E8%8A%B1%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "艾旦影视",
+      "name": "艾旦影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%89%BE%E6%97%A6%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "八戒影视",
+      "name": "八戒影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%85%AB%E6%88%92%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "白洋影院",
+      "name": "白洋影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%99%BD%E6%B4%8B%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "4KVM",
+      "name": "4KVM",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/4KVM.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "4k影视",
+      "name": "4K影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/4Kyingshi.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "4K秒播",
+      "name": "4K秒播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/4K%E7%A7%92%E6%92%AD.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "30剧集网",
+      "name": "30剧集网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/30%E5%89%A7%E9%9B%86%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "99短剧网",
+      "name": "99短剧网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/99%E7%9F%AD%E5%89%A7%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "1905影院",
+      "name": "1905影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/1905%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "4567影视",
+      "name": "4567影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/4567%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "8090电影网",
+      "name": "8090电影网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/8090%E7%94%B5%E5%BD%B1%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "绿色影视",
+      "name": "绿色影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%BB%BF%E8%89%B2%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "91电视直播",
+      "name": "91电视直播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/91%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "麦田影院",
+      "name": "🧿麦田影院",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "请求头": "User-Agent$MOBILE_UA#Referer$https://mtyy7.com/",
+        "主页url": "https://mtyy7.com/",
+        "简介": "描述:&&</div>",
+        "数组": "<a&&</a>",
+        "标题": "alt=\"&&\"[替换:封面图>>空]",
+        "图片": "data-src=\"&&\"",
+        "副标题": "public-list-prb hide ft2\">&&</span>",
+        "线路数组": "fa ds-dianying&&</a>",
+        "线路标题": "</i>&&</span>",
+        "播放数组": "anthology-list-play size\">&&</ul>",
+        "播放标题": ">&&</a>",
+        "播放链接": "href=\"&&\"",
+        "跳转播放链接": "var player_data=*\"url\":\"&&\"",
+        "分类url": "https://mtyy7.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html[https://mtyy7.com/vodtype/{cateId}.html];;mrc",
+        "分类": "🎬电影$1#🎬电视剧$2#🎬动漫$3#🎬综艺$4"
+      }
+    },
+    {
+      "key": "808影院",
+      "name": "808影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/808%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "6080新视觉",
+      "name": "6080新视觉",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/6080%E6%96%B0%E8%A7%86%E8%A7%89.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "DJ哟哟",
+      "name": "DJ哟哟",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/DJ%E5%93%9F%E5%93%9F.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "VS影院",
+      "name": "VS影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/VS%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "爱听音乐",
+      "name": "爱听音乐",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%88%B1%E5%90%AC%E9%9F%B3%E4%B9%90.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "枫叶音乐",
+      "name": "枫叶音乐",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%9E%AB%E5%8F%B6%E9%9F%B3%E4%B9%90.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "千千音乐",
+      "name": "千千音乐",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%8D%83%E5%8D%83%E9%9F%B3%E4%B9%90.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "音乐聚合",
+      "name": "音乐聚合",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9F%B3%E4%B9%90%E8%81%9A%E5%90%88.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "CNFLIX",
+      "name": "CNFLIX",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/CNFLIX.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "37电影网",
+      "name": "37电影网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/37%E7%94%B5%E5%BD%B1%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "66大片网",
+      "name": "66大片网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/66%E5%A4%A7%E7%89%87%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "275听书",
+      "name": "275听书",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/275%E5%90%AC%E4%B9%A6.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "555影视",
+      "name": "555影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/555%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "五五短剧",
+      "name": "五五短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E4%BA%94%E4%BA%94%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "石榴短剧",
+      "name": "石榴短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%9F%B3%E6%A6%B4%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "开心短剧",
+      "name": "开心短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%BC%80%E5%BF%83%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "动漫巴士",
+      "name": "动漫巴士",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%8A%A8%E6%BC%AB%E5%B7%B4%E5%A3%AB.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "蚕驰短剧",
+      "name": "蚕驰短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%9A%95%E9%A9%B0%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "毒舌短剧",
+      "name": "毒舌短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%AF%92%E8%88%8C%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "短剧大全",
+      "name": "短剧大全",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%9F%AD%E5%89%A7%E5%A4%A7%E5%85%A8.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "xml_光速资源",
+      "name": "光速资源",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "速播资源",
+      "name": "速播资源",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xml_快车资源",
+      "name": "快车资源",
+      "type": 0,
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "星辰影院",
+      "name": "星辰影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%98%9F%E8%BE%B0%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "央视网",
+      "name": "央视网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A4%AE%E8%A7%86%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "兄弟影视",
+      "name": "兄弟影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%85%84%E5%BC%9F%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "星芽短剧",
+      "name": "星芽短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%98%9F%E8%8A%BD%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "雪糕TV",
+      "name": "雪糕TV",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9B%AA%E7%B3%95TV.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "一起看",
+      "name": "一起看",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E4%B8%80%E8%B5%B7%E7%9C%8B.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "小苹果",
+      "name": "小苹果",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%B0%8F%E8%8B%B9%E6%9E%9C.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "小皮影院",
+      "name": "小皮影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%B0%8F%E7%9A%AE%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "夏日影院",
+      "name": "夏日影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%A4%8F%E6%97%A5%E5%BD%B1%E9%99%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "喜福短剧",
+      "name": "喜福短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%96%9C%E7%A6%8F%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "西瓜影视",
+      "name": "西瓜影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%A5%BF%E7%93%9C%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "西饭短剧",
+      "name": "西饭短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%A5%BF%E9%A5%AD%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "悟圣短剧",
+      "name": "悟圣短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%82%9F%E5%9C%A3%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "极速追剧",
+      "name": "极速追剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%9E%81%E9%80%9F%E8%BF%BD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "金牌",
+      "name": "金牌",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%87%91%E7%89%8C.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "追剧达人",
+      "name": "追剧达人",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%BF%BD%E5%89%A7%E8%BE%BE%E4%BA%BA.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "追影",
+      "name": "追影",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%BF%BD%E5%BD%B1.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "",
+      "name": "在线短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%9C%A8%E7%BA%BF%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "粤漫",
+      "name": "粤漫",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%B2%A4%E6%BC%AB.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "悦听吧",
+      "name": "悦听吧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%82%A6%E5%90%AC%E5%90%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "月之祠",
+      "name": "月之祠",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%9C%88%E4%B9%8B%E7%A5%A0.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "优酷",
+      "name": "优酷",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E4%BC%98%E9%85%B7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "映像星球",
+      "name": "映像星球",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%98%A0%E5%83%8F%E6%98%9F%E7%90%83.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "映刻短剧",
+      "name": "映刻短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%98%A0%E5%88%BB%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "樱桃短剧",
+      "name": "樱桃短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%A8%B1%E6%A1%83%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "影巢",
+      "name": "影巢",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%BD%B1%E5%B7%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "影探",
+      "name": "影探",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%BD%B1%E6%8E%A2.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "影视",
+      "name": "影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "樱花动漫",
+      "name": "樱花动漫",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%A8%B1%E8%8A%B1%E5%8A%A8%E6%BC%AB.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "音乐聚合",
+      "name": "音乐聚合",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E9%9F%B3%E4%B9%90%E8%81%9A%E5%90%88.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "易听书网",
+      "name": "易听书网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E6%98%93%E5%90%AC%E4%B9%A6%E7%BD%91.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "移动4k",
+      "name": "移动4k",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%A7%BB%E5%8A%A84k.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "一起影视",
+      "name": "一起影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E4%B8%80%E8%B5%B7%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "红果听书",
+      "name": "红果听书",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%BA%A2%E6%9E%9C%E5%90%AC%E4%B9%A6.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "红果影视",
+      "name": "红果影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%BA%A2%E6%9E%9C%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "华数",
+      "name": "华数",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%8D%8E%E6%95%B0.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "华数TV",
+      "name": "华数TV",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%8D%8E%E6%95%B0TV.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "华谊影视",
+      "name": "华谊影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%8D%8E%E8%B0%8A%E5%BD%B1%E8%A7%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "55短剧",
+      "name": "55 • 短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/55%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "28短剧",
+      "name": "28 • 短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/28%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "糖豆",
+      "name": "糖豆",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%B3%96%E8%B1%86.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "世界听书",
+      "name": "世界 • 听书",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E4%B8%96%E7%95%8C%E5%90%AC%E4%B9%A6.py",
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "爱听音乐",
+      "name": "爱听 • 音乐",
+      "type": 3,
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%88%B1%E5%90%AC%E9%9F%B3%E4%B9%90.py"
+    },
+    {
+      "key": "果果短剧",
+      "name": "果果 • 短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "请求头": "User-Agent$MOBILE_UA",
+        "编码": "UTF-8",
+        "分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
+        "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
+      },
+      "genre": "shortdrama"
+    },
+    {
+      "key": "面包影视",
+      "name": "面包 • 影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "请求头": "User-Agent$MOBILE_UA",
+        "编码": "UTF-8",
+        "分类url": "https://v.aiwule.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "电影$20#电视剧$21#动漫$23#综艺$22#短剧$47",
+        "简介": "简介：&&"
+      }
+    },
+    {
+      "key": "番社动漫",
+      "name": "番社 • 动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "请求头": "User-Agent$MOBILE_UA",
+        "编码": "UTF-8",
+        "主页url": "https://dora.xiaoxinbk.com/",
+        "数组": "class=\"card-img-bili\"&&</a>",
+        "标题": "alt=\"&&\"",
+        "图片": "data-url=\"&&\"",
+        "链接": "href=\"&&\"",
+        "线路标题": "mt-0\">&&</h3>",
+        "播放数组": "class=\"card-body button-list\"&&</div>",
+        "播放列表": "<a&&a>",
+        "播放链接": "href=\"&&\"",
+        "播放标题": ">&&</",
+        "分类url": "https://www.dora-video.cn/search/sy/?niandai={year}&cat={class}&tag={cateId}&gaojijiansuo=1&zhuangtai={by}",
+        "分类": "全部$0#动画$20#剧场版$21#MV$22#预告片$23#直播$27#同人$25#民间$26#目录$28#中篇$30",
+        "剧情": "哆啦A梦新番$1#新哆啦A梦 台湾配音$2#哆啦A梦剧场版$3#最新预告片$6#剧场版集合$7#哆啦A梦MV$4#哆啦A梦七小子集合$11#生日特别篇$19#哆啦A梦生日特别篇$12#哆啦美生日特别篇$14#大雄生日特别篇$13#静香生日特别篇$15#胖虎生日特别篇$16#小夫生日特别篇$17#24小时直播$24#哆啦A梦中篇附映$29#哆啦A梦大山版 - 哆啦a梦1979版国语旧版 - 旧版$31#哆啦A梦大山修复&补档区$32#藤子·F·不二雄【其它动画】$33",
+        "排序": "全部$0#完结$2#连载$1#待定$-1"
+      },
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "巴士动漫",
+      "name": "巴士 • 动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "请求头": "User-Agent$MOBILE_UA#Accept$text/html#accept-language$zh-CN,zh;q=0.8",
+        "分类url": "https://dmbus.cc/show-{cateId}--{by}-{class}--{year}-{catePg}.html",
+        "分类": "国漫$1#日漫$2#欧美动漫$3#电影$4",
+        "数组": "class=\"item\">&&</li>",
+        "简介": "剧情：&&</p>",
+        "标题": "title=\"&&在线观看\"",
+        "副标题": "desc\">&&</span>",
+        "图片": "data-bg=\"&&\"",
+        "搜索url": "https://dmbus.cc/s----------.html?wd={wd}",
+        "倒序": "1"
+      }
+    },
+    {
+      "key": "舞曲DJ",
+      "name": "舞曲DJ",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E8%88%9E%E6%9B%B2dj.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "红果短剧",
+      "name": "红果 • 短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "xml_茅台资源",
+      "name": "茅台资源",
+      "type": 0,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "非凡资源",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "天涯资源",
+      "name": "天涯资源",
+      "type": 1,
+      "api": "https://ty.tyyszy5.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "暴风资源",
+      "name": "暴风资源",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "虎牙资源",
+      "name": "虎牙资源",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "牛牛资源",
+      "name": "牛牛资源",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "360资源",
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xml_电影天堂",
+      "name": "电影天堂",
+      "type": 0,
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "快车资源",
+      "name": "快车资源",
+      "type": 1,
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "吉吉影视",
+      "name": "吉吉影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "分类url": "https://www.jnyxgjg.com/vodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html",
+        "分类": "短剧$40#电视剧$2#电影$1#动漫$4#综艺$3"
+      }
+    },
+    {
+      "key": "麻花观影",
+      "name": "麻花观影",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "简介": "white-space: initial;\">&&</p></div>",
+        "数组": "fed-list-item fed-padding fed-col-xs4 fed-col-sm3 fed-col-md2\">&&</li>",
+        "图片": "data-original=\"&&\"",
+        "标题": "fed-visible fed-part-eone\" href=*>&&</a>",
+        "副标题": "fed-text-white fed-text-center\">&&</span>",
+        "线路数组": "fed-btns-info fed-rims-info fed-part-eone&&</a>",
+        "线路标题": ">&&<[不包含:腾讯#奇艺]",
+        "分类url": "https://www.mahuadyw.net/s/{cateId}/area/{area}/class/{class}/page/{catePg}/year/{year}.html",
+        "分类": "国产剧$guochanju#电影$dianying#电视剧$lianxuju#综艺$zongyi#动漫$dongman"
+      }
+    },
+    {
+      "key": "农民观影",
+      "name": "农民观影",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "简介": "小林子为您剧情介绍:+style=\"display: none;\">&&</span>",
+        "副标题": "pic-text text-right\">&&</span>",
+        "分类url": "https://www.huamujx.com/vodtype/{cateId}-{catePg}.html",
+        "分类": "短剧$41#电视剧$2#电影$1#动漫$4#综艺$3"
+      }
+    },
+    {
+      "key": "csp_hmhd",
+      "name": "河马影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/xbpq.jar",
+      "ext": {
+        "分类url": "https://www.hemahd.com/tags/{cateId}-{area}-------{catePg}---{year}.html",
+        "分类": "电影&电视剧&动漫&综艺",
+        "分类值": "1&2&3&4"
+      }
+    },
+    {
+      "key": "量子资源",
+      "name": "量子资源",
+      "type": 1,
+      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": [
+        "动漫片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "战争片",
+        "恐怖片",
+        "记录片",
+        "剧情片",
+        "国产剧",
+        "香港剧",
+        "欧美剧",
+        "韩国剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "欧美动漫",
+        "国产动漫",
+        "日韩动漫",
+        "港台动漫",
+        "海外动漫",
+        "短剧"
+      ]
+    },
+    {
+      "key": "csp_qq",
+      "name": "┃SP┃腾讯视频",
+      "type": 3,
+      "api": "csp_qq",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%AE%98%E6%BA%90.jar"
+    },
+    {
+      "key": "csp_iqiyi",
+      "name": "┃SP┃奇艺影视",
+      "type": 3,
+      "api": "csp_iqiyi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%AE%98%E6%BA%90.jar"
+    },
+    {
+      "key": "csp_mgtv",
+      "name": "┃SP┃芒果电影",
+      "type": 3,
+      "api": "csp_mgtv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%AE%98%E6%BA%90.jar"
+    },
+    {
+      "key": "csp-youku",
+      "name": "┃SP┃优酷电影",
+      "type": 3,
+      "api": "csp_youku",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/daiweicuhn521/waynfifdwj/refs/heads/main/%E5%AE%98%E6%BA%90.jar"
+    },
+    {
+      "key": "索尼资源",
+      "name": " 🍁索尼资源",
+      "type": 0,
+      "api": "https://suoniapi.com/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "parses": [
+    {
+      "name": "Json轮询（推荐）",
+      "type": 2,
+      "url": "Sequence"
+    },
+    {
+      "name": "Web并发",
+      "type": 3,
+      "url": "WebParallel"
+    },
+    {
+      "name": "Json并发",
+      "type": 2,
+      "url": "Parallel"
+    },
+    {
+      "name": "聚合1",
+      "type": 3,
+      "url": "Demo"
+    },
+    {
+      "name": "聚合0",
+      "type": 3,
+      "url": "Web"
+    },
+    {
+      "name": "摸鱼测压",
+      "type": 1,
+      "url": "http://vipjx.xn--v4q818bf34b.com/moyu64.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "rx",
+          "ltnb",
+          "bilibili",
+          "1905",
+          "xigua"
+        ]
+      }
+    },
+    {
+      "name": "NG解析",
+      "type": 1,
+      "url": "http://119.91.123.253:2345/Api/yun.php?url="
+    },
+    {
+      "name": "一点影视",
+      "type": 0,
+      "url": "https://play.movurl.xyz/?url="
+    },
+    {
+      "name": "云解析",
+      "type": 0,
+      "url": "https://yparse.ik9.cc/index.php?url="
+    },
+    {
+      "name": "M3U8无广告解析",
+      "type": 0,
+      "url": "https://jx.m3u8.tv/jiexi/?url="
+    },
+    {
+      "name": "圣圣云",
+      "type": 0,
+      "url": "http://82.156.40.118:1234/jx/?url="
+    },
+    {
+      "name": "BlibliPlayer",
+      "type": 0,
+      "url": "https://jx.oftens.top/player/?url="
+    },
+    {
+      "name": "阳途解析",
+      "type": 0,
+      "url": "https://jx.yangtu.top/?url="
+    },
+    {
+      "name": "弹幕解析",
+      "type": 0,
+      "url": "https://dmjx.m3u8.tv/?url="
+    },
+    {
+      "name": "超快解析",
+      "type": 0,
+      "url": "https://www.ckplayer.vip/jiexi/?url="
+    },
+    {
+      "name": "麒麟解析",
+      "type": 0,
+      "url": "https://jx.haokantv.cyou/player/?url="
+    },
+    {
+      "name": "JY解析",
+      "type": 0,
+      "url": "https://jx.playerjy.com/?url="
+    },
+    {
+      "name": "盘古解析",
+      "type": 0,
+      "url": "https://www.pangujiexi.com/jiexi/?url="
+    },
+    {
+      "name": "8090",
+      "type": 0,
+      "url": "https://www.8090.la/8090/?url="
+    },
+    {
+      "name": "JSONPlayer",
+      "type": 0,
+      "url": "https://jx.777jiexi.com/player/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "sohu"
+        ]
+      }
+    },
+    {
+      "name": "夜幕解析",
+      "type": 0,
+      "url": "https://www.yemu.xyz/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "sohu"
+        ]
+      }
+    },
+    {
+      "name": "BL解析",
+      "type": 0,
+      "url": "https://vip.bljiex.com/?v=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "sohu"
+        ]
+      }
+    },
+    {
+      "name": "8090G",
+      "type": 0,
+      "url": "https://www.8090g.cn/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "sohu"
+        ]
+      }
+    },
+    {
+      "name": "左岸解析",
+      "type": 0,
+      "url": "https://jx.jsonplayer.com/player/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "sohu"
+        ]
+      }
+    },
+    {
+      "name": "晨光解析",
+      "type": 0,
+      "url": "https://www.cgdyw.net/jiexi/jiexi-gf/?url=",
+      "ext": {
+        "flag": [
+          "youku",
+          "优酷",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯"
+        ]
+      }
+    },
+    {
+      "name": "虾米解析",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "flag": [
+          "youku",
+          "优酷",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯"
+        ]
+      }
+    },
+    {
+      "name": "饭团解析",
+      "type": 0,
+      "url": "https://www.fantuantva.com/jiexi/jiexi-gf/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "letv",
+          "乐视",
+          "sohu"
+        ]
+      }
+    },
+    {
+      "name": "爱豆解析",
+      "type": 0,
+      "url": "https://jx.aidouer.net/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "sohu"
+        ]
+      }
+    },
+    {
+      "name": "聚合",
+      "type": 3,
+      "url": "Demo"
+    },
+    {
+      "name": "线路1",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.57"
+        }
+      }
+    },
+    {
+      "name": "线路2",
+      "type": 0,
+      "url": "https://jx.quankan.app/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "线路3",
+      "type": 0,
+      "url": "https://jx.yparse.com/index.php?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "线路4",
+      "type": 0,
+      "url": "https://jx.jsonplayer.com/player/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "线路5",
+      "type": 0,
+      "url": "https://jx.aidouer.net/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36",
+          "referer": "https://jiejie.uk/"
+        }
+      }
+    },
+    {
+      "name": "线路6",
+      "type": 0,
+      "url": "https://jx.777jiexi.com/player/?url="
+    },
+    {
+      "name": "线路7",
+      "type": 0,
+      "url": "https://www.8090g.cn/?url="
+    },
+    {
+      "name": "线路8",
+      "type": 0,
+      "url": "https://jx.yangtu.top?url="
+    },
+    {
+      "name": "线路9",
+      "type": 0,
+      "url": "https://jx.m3u8.tv/jiexi/?url="
+    },
+    {
+      "name": "线路10",
+      "type": 0,
+      "url": "https://www.ckplayer.vip/jiexi/?url="
+    },
+    {
+      "name": "kyB",
+      "type": 1,
+      "url": "https://stray.serv00.net/ky.php?url=",
+      "ext": {
+        "flag": [
+          "kyB"
+        ]
+      }
+    },
+    {
+      "name": "不累",
+      "type": 0,
+      "url": "https://blbfq.f3322.net/player/analysis.php?v=",
+      "ext": {
+        "flag": [
+          "qiyi",
+          "qq",
+          "letv",
+          "sohu",
+          "youku",
+          "mgtv",
+          "bilibili",
+          "wasu",
+          "xigua",
+          "1905"
+        ]
+      }
+    },
+    {
+      "name": "cod",
+      "type": 0,
+      "url": "https://ksksl.codjx.com/?url="
+    },
+    {
+      "name": "byg解析",
+      "type": 0,
+      "url": "https://byg.ziqj5.shop/?url="
+    },
+    {
+      "name": "xmflv",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    },
+    {
+      "name": "365",
+      "type": 0,
+      "url": "https://chaxun.truechat365.com/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "iqiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ]
+      }
+    },
+    {
+      "name": "26db",
+      "type": 0,
+      "url": "http://vip.26db.cn/g/?url="
+    },
+    {
+      "name": "看看",
+      "type": 0,
+      "url": "https://jx.m3u8.pw/?url="
+    },
+    {
+      "name": "FreeOK",
+      "type": 0,
+      "url": "https://play.86516.tk/OKPlayer/?url="
+    },
+    {
+      "name": "free",
+      "type": 0,
+      "url": "https://h5.freejson.xyz/player/?url="
+    },
+    {
+      "name": "777",
+      "type": 0,
+      "url": "https://jx.777jiexi.com/player/?url="
+    },
+    {
+      "name": "杰森",
+      "type": 0,
+      "url": "https://jx.jsonplayer.com/player/?url="
+    },
+    {
+      "name": "战狼",
+      "type": 0,
+      "url": "https://jx.zhanlangbu.com/?url="
+    },
+    {
+      "name": "ok",
+      "type": 0,
+      "url": "https://okjx.cc/?url="
+    },
+    {
+      "name": "bozrc",
+      "type": 0,
+      "url": "https://jx.bozrc.com:4433/player/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "leshi",
+          "LS",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ],
+        "header": {
+          "User-Agent": ""
+        }
+      }
+    },
+    {
+      "name": "NG解析",
+      "type": 1,
+      "url": "http://119.91.123.253:2345/Api/yun.php?url="
+    },
+    {
+      "name": "春盈解析",
+      "type": 1,
+      "url": "http://119.91.123.253:2345/Api/yun.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "企鹅",
+          "IQiYi",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "YouKu",
+          "优酷",
+          "sohu",
+          "SoHu",
+          "搜狐",
+          "letv",
+          "LeShi",
+          "乐视",
+          "imgo",
+          "mgtv",
+          "MangGuo",
+          "芒果",
+          "SLYS4k",
+          "BYGA",
+          "luanzi",
+          "AliS",
+          "dxzy",
+          "bilibili",
+          "QEYSS",
+          "xigua",
+          "西瓜视频",
+          "腾讯视频",
+          "奇艺视频",
+          "优酷视频",
+          "芒果视频",
+          "乐视视频"
+        ],
+        "header": {
+          "User-Agent": "Dart/2.18 (dart:io)"
+        }
+      }
+    },
+    {
+      "name": "ZY解析",
+      "type": 1,
+      "url": "http://115.231.220.36:8801/jx/tvbox/2.php?url="
+    },
+    {
+      "name": "晨曦解析",
+      "type": 1,
+      "url": "http://jiexi1.itcxo.cn/api/?key=2NTgVWfapKzXNuue0h&url="
+    }
+  ],
+  "flags": [
+    "kyB",
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "xigua",
+    "bilibili",
+    "miaoparty",
+    "miaoparty2",
+    "miaoparty3",
+    "longteng",
+    "renrenmi",
+    "优酷",
+    "芒果",
+    "腾讯",
+    "爱奇艺",
+    "奇艺",
+    "乐视",
+    "ltnb",
+    "rx",
+    "rongxing",
+    "ld",
+    "LD",
+    "laodi",
+    "xueren",
+    "xfyun",
+    "ziqie",
+    "wuduzy",
+    "CL4K",
+    "xuanfeng",
+    "1920l",
+    "duoduozy"
+  ],
+  "ijk": [
+    {
+      "group": "软解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "overlay-format",
+          "value": "842225234"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "soundtouch",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "start-on-prepared",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "http-detect-range-support",
+          "value": "0"
+        },
+        {
+          "category": 1,
+          "name": "fflags",
+          "value": "fastseek"
+        },
+        {
+          "category": 2,
+          "name": "skip_loop_filter",
+          "value": "48"
+        },
+        {
+          "category": 4,
+          "name": "reconnect",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "max-buffer-size",
+          "value": "5242880"
+        },
+        {
+          "category": 4,
+          "name": "enable-accurate-seek",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-hevc",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "group": "硬解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "overlay-format",
+          "value": "842225234"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "soundtouch",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "start-on-prepared",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "http-detect-range-support",
+          "value": "0"
+        },
+        {
+          "category": 1,
+          "name": "fflags",
+          "value": "fastseek"
+        },
+        {
+          "category": 2,
+          "name": "skip_loop_filter",
+          "value": "48"
+        },
+        {
+          "category": 4,
+          "name": "reconnect",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "max-buffer-size",
+          "value": "5242880"
+        },
+        {
+          "category": 4,
+          "name": "enable-accurate-seek",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-hevc",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "ads": [
+    "mimg.0c1q0l.cn",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "mc.usihnbcq.cn",
+    "mg.g1mm3d.cn",
+    "mscs.svaeuzh.cn",
+    "cnzz.hhttm.top",
+    "tp.vinuxhome.com",
+    "cnzz.mmstat.com",
+    "www.baihuillq.com",
+    "s23.cnzz.com",
+    "z3.cnzz.com",
+    "c.cnzz.com",
+    "stj.v1vo.top",
+    "z12.cnzz.com",
+    "img.mosflower.cn",
+    "tips.gamevvip.com",
+    "ehwe.yhdtns.com",
+    "xdn.cqqc3.com",
+    "www.jixunkyy.cn",
+    "sp.chemacid.cn",
+    "hm.baidu.com",
+    "s9.cnzz.com",
+    "z6.cnzz.com",
+    "um.cavuc.com",
+    "mav.mavuz.com",
+    "wofwk.aoidf3.com",
+    "z5.cnzz.com",
+    "xc.hubeijieshikj.cn",
+    "tj.tianwenhu.com",
+    "xg.gars57.cn",
+    "k.jinxiuzhilv.com",
+    "cdn.bootcss.com",
+    "ppl.xunzhuo123.com",
+    "xomk.jiangjunmh.top",
+    "img.xunzhuo123.com",
+    "z1.cnzz.com",
+    "s13.cnzz.com",
+    "xg.huataisangao.cn",
+    "z7.cnzz.com",
+    "xg.huataisangao.cn",
+    "z2.cnzz.com",
+    "s96.cnzz.com",
+    "q11.cnzz.com",
+    "thy.dacedsfa.cn",
+    "xg.whsbpw.cn",
+    "s19.cnzz.com",
+    "z8.cnzz.com",
+    "s4.cnzz.com",
+    "f5w.as12df.top",
+    "ae01.alicdn.com",
+    "www.92424.cn",
+    "k.wudejia.com",
+    "vivovip.mmszxc.top",
+    "qiu.xixiqiu.com",
+    "cdnjs.hnfenxun.com",
+    "cms.qdwght.com"
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
